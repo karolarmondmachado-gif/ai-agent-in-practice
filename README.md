@@ -1,97 +1,89 @@
-# DIO Agent na Prática
+# 🤖 AI Agent in Practice | From Learning to Building
 
-Desafio de Projeto da [DIO](https://dio.me): configure o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) e use as skills dele para estudar, praticar e planejar a sua carreira.
+## 📒 Sobre o projeto
 
-## Como fazer
+Projeto desenvolvido para o desafio **DIO Agent na Prática**, com o objetivo de compreender a configuração, a arquitetura e a aplicação de agentes de inteligência artificial.
 
-1. Clique em **Use this template** para criar a sua cópia deste repositório.
-2. Siga os passos abaixo, copiando cada prompt para o DIO Agent.
-3. Preencha a seção [Minha entrega](#minha-entrega) e entregue o link da sua cópia na DIO.
+## 🛠️ Tecnologias utilizadas
 
-## 1. Configure o DIO Agent
+- Google Antigravity
+- DIO Agent
+- Inteligência Artificial Generativa
+- Agent Skills
+- Context Engineering
+- GitHub
+- Markdown
 
-- Instale um harness. Recomendamos o [Google Antigravity](https://antigravity.google/docs), mas qualquer um [da lista do DIO Agent](https://github.com/digitalinnovationone/dio-agent#-comece-em-3-passos) funciona.
-- Baixe o [DIO Agent](https://github.com/digitalinnovationone/dio-agent) em **Code**, **Download ZIP**, e extraia.
-- No harness, abra a pasta que tem o arquivo `AGENTS.md` e mande:
+## 🚀 Minha entrega
 
-```
-Oi!
-Quem é você e como pode me ajudar nos meus estudos na DIO?
-```
+### 1. Configuração e apresentação do agente
 
-Se ele se apresentar como DIO Agent, está tudo certo.
+Configurei o DIO Agent no Google Antigravity, utilizando um workspace independente para preservar o isolamento dos meus projetos pessoais.
 
-## 2. Estudar
+Solicitei que o agente interpretasse o arquivo AGENTS.md e apresentasse seu propósito e suas habilidades.
 
-Troque o conceito pelo que você quer entender:
+O agente se apresentou corretamente como DIO Agent, explicando suas funcionalidades de mentoria, planejamento de estudos, resolução de desafios, pesquisa e revisão de portfólio.
 
-```
-Me explica o que é uma skill de um agente de IA.
-Meu nível: uso IA no dia a dia, mas nunca configurei um agente.
-```
+### 2. Estudar — Arquitetura de agentes de IA
 
-## 3. Praticar
+Solicitei uma explicação sobre os seguintes conceitos:
 
-Use um desafio em que você travou ou este exemplo:
+- Agent
+- Harness
+- Skills
+- Context Engineering
+- Sistemas multiagentes
 
-```
-Estou travado em um Desafio de Código da DIO.
-O desafio pede a soma de todos os números de 1 até N.
-Meu código imprime só o último número, não a soma:
-let n = parseInt(gets());
-let soma = 0;
-for (let i = 1; i <= n; i++) {
-  soma = i;
-}
-print(soma);
-Me ajuda a destravar sem dar a resposta pronta.
-```
+O agente apresentou exemplos práticos em JavaScript e demonstrou como agentes especializados podem colaborar no desenvolvimento, na manutenção e nos testes de aplicações.
 
-## 4. Planejar
+Também explorei a diferença entre ferramentas e skills, compreendendo a importância da organização do contexto e da especialização dos agentes.
 
-Preencha os colchetes com a sua Trilha:
+### 3. Praticar — Desenvolvimento de uma Security Skill
 
-```
-Quero montar um plano de estudos.
-Trilha: [link do seu Bootcamp ou Formação]
-Objetivo: concluir em [4 semanas].
-Meu nível: [iniciante, intermediário ou avançado].
-Tempo: [1 hora por dia, de segunda a sexta].
-```
+Adaptei esta etapa aos meus objetivos profissionais e ao desenvolvimento do meu próprio aplicativo.
 
-## Bônus: seu próximo passo
+Solicitei orientação para estruturar uma skill reutilizável destinada a um agente especializado em segurança de aplicações.
 
-Se você quer construir com IA:
+O agente apresentou um processo dividido em seis etapas:
 
-```
-Quero escolher meu próximo passo na Carreira AI Builder.
-Quero construir: [um app para os pedidos do meu negócio].
-Programação: [nenhuma, o básico ou trabalho com isso].
-Objetivo: [tirar uma ideia do papel].
-```
+1. Definição do objetivo e dos gatilhos.
+2. Coleta e organização do contexto.
+3. Estruturação do checklist de segurança com referências à OWASP.
+4. Padronização do formato de saída.
+5. Definição de guardrails e limites de atuação.
+6. Testes, validação e refinamento.
+
+Essa atividade me ajudou a compreender como projetar uma skill especializada, reutilizável e preparada para uma futura integração com sistemas multiagentes.
+
+### 4. Planejar — Carreira AI Builder
+
+Considerando meus estudos em JavaScript, React Native, inteligência artificial e desenvolvimento de aplicações, solicitei um plano de evolução profissional.
+
+O agente sugeriu quatro fases progressivas:
+
+| Fase | Objetivo |
+| --- | --- |
+| 1 | Fundamentos de IA, JavaScript assíncrono e APIs |
+| 2 | TypeScript, desenvolvimento de aplicações e agentes de código |
+| 3 | Python, RAG e integração de ferramentas |
+| 4 | Orquestração multiagente, LangChain, LangGraph e MCP |
+
+O planejamento também incluiu projetos práticos, supervisão humana, avaliação de agentes e observabilidade.
+
+## 💭 Como foi para mim
+
+Como empreendedora e profissional de marketing e direção criativa, estou expandindo continuamente meus conhecimentos em tecnologia, programação e inteligência artificial.
+
+Atualmente, além de realizar formações e cursos, estou desenvolvendo meu próprio aplicativo e explorando a criação de agentes especializados.
+
+Este desafio me permitiu compreender melhor como estruturar agentes, organizar suas habilidades e estabelecer limites de atuação, preservando a independência entre diferentes projetos.
+
+Mais do que aprender a utilizar um agente existente, meu objetivo é desenvolver meus próprios agentes inteligentes, capazes de colaborar em processos de desenvolvimento, segurança, testes e inovação.
+
+Acredito no aprendizado contínuo e na combinação entre criatividade, tecnologia e inteligência artificial para construir soluções reais.
 
 ---
 
-## Minha entrega
+**Developed by Karoline Armond**
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
-### Configure
-
-_Cole o print do DIO Agent se apresentando._
-
-### Estudar
-
-_Cole o print da explicação._
-
-### Praticar
-
-_Cole o print da dica que destravou você._
-
-### Planejar
-
-_Cole o print do seu plano de estudos._
-
-### Como foi para você
-
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Projeto desenvolvido para o desafio DIO Agent na Prática.
